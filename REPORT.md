@@ -2,7 +2,7 @@
 
 IE 421, University of Illinois Urbana-Champaign, **Group 09**. Advisor Prof. David Lariviere. Updated December 15, 2026.
 
-The **[final report draft](README.md)** is the current project summary. This December 15 snapshot preserves earlier experiments, workstreams, targets and open tasks. For subsequent results, see the [helicopter recovery study](bench/coherent/DEC14.md#geometry-steering-in-the-69-skipped-helicopter-windows), [skyline comparison](bench/coherent/SKYLINE.md) and [Xeon reruns](bench/results/2026-12-20-xeon.md). [Reproduction guide](REPRODUCING.md) · [Current plan](README_UPDATES.md#current-analytics-plan)
+See the [project overview](README.md) for demos and the **[final report](FINAL_REPORT.md)** for methods and results. This December 15 snapshot preserves earlier experiments, workstreams, targets and open tasks. For subsequent results, see the [helicopter recovery study](bench/coherent/DEC14.md#geometry-steering-in-the-69-skipped-helicopter-windows), [skyline comparison](bench/coherent/SKYLINE.md) and [Xeon reruns](bench/results/2026-12-20-xeon.md). [Reproduction guide](REPRODUCING.md) · [Current plan](README_UPDATES.md#current-analytics-plan)
 
 ## Contents
 

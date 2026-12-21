@@ -44,11 +44,11 @@ Start with [core RF tools](core/README.md#synthetic-iq-workstream-a-readme_updat
   and site RF ray trace alongside receiver and channel counts and identities,
   SNR, carrier frequency estimates and standard deviation for the displayed
   aircraft. [Demo measurements](REPRODUCING.md#rf-evidence-for-the-skyline-demo)
-- Maintain the [final report](README.md), [engineering notes](REPORT.md) and [reproduction guide](REPRODUCING.md). Explore U55C vision acceleration once a labeled detector baseline exists.
+- Maintain the [final report](FINAL_REPORT.md), [engineering notes](REPORT.md) and [reproduction guide](REPRODUCING.md). Explore U55C vision acceleration once a labeled detector baseline exists.
 
 ### Shared
 
-- Write your [individual contribution](README.md#team-contributions) in your own words. Link one technical decision to the code, test or measurement that supports it.
+- Write your [individual contribution](FINAL_REPORT.md#7-team-contributions-and-contact) in your own words. Link one technical decision to the code, test or measurement that supports it.
 - Record evidence and assumptions in the [research tracker](PROFESSOR_FEEDBACK.md).
 - Keep raw recordings and private access links out of Git. Record session, checksum, window, and clock/source metadata needed for reproducibility.
 - Report valid transmissions and distinct aircraft, alongside false or unresolved additions. Distinguish synthetic truth, real-capture corroboration, and provisional video alignment.
