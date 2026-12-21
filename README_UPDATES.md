@@ -2,7 +2,7 @@
 
 IE 421, University of Illinois Urbana-Champaign. Updated December 20, 2026.
 
-The [final report draft](README.md) presents the project and measured results.
+The [project overview](README.md) links to the demos and code. The [final report](FINAL_REPORT.md) explains the methods and results.
 Use this file to find [current priorities](#current-analytics-plan), the
 [repository layout](#16-repository-layout) and the original workstream numbers.
 
@@ -500,7 +500,8 @@ The current checkout contains the following parts of the ADS-B project.
 
 | Path | Purpose |
 |---|---|
-| [README.md](README.md) and [REPORT.md](REPORT.md) | Final report draft and earlier engineering notes |
+| [README.md](README.md) | Project overview, demos and code directory |
+| [FINAL_REPORT.md](FINAL_REPORT.md) and [REPORT.md](REPORT.md) | Final report and earlier engineering notes |
 | [core/](core/README.md) | C++20 generator, demodulator, tracking, feed and replay tools |
 | [protocol/](protocol/feed_spec.md) and [spec/](spec/README.md) | Feed v1 schema, generated messages and verification models |
 | [gateway/](gateway/README.md) | Live and replayed tracks over WebSocket |
